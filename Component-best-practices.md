@@ -1,0 +1,1 @@
+- Put the base CSS class name in a const on the top of the file after the imports
