@@ -1,5 +1,6 @@
-> Please feel free to ignore these conventions if they get in your way. These are just "best effort" suggestions
+> Please feel free to ignore these conventions if they get in your way or you are not sure of how to follow them. These are just "best effort" suggestions
 
+- Make [your components styles overridable](https://github.com/klarna/ui/wiki/How-to-make-a-component-styles-overridable)
 - Put the base CSS class name in a `const` on the top of the file, after the imports
 - Keep components stateless (controlled). If possible, write components that are simply functions instead of using ES6 Classes or `React.createClass`
 
