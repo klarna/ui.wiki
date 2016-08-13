@@ -1,2 +1,0 @@
-- Put the base CSS class name in a const on the top of the file after the imports
-- Keep components stateless (controlled). If possible, write components that are simply functions instead of using ES6 Classes or `React.createClass`
