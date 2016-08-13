@@ -4,7 +4,7 @@
 - Put the base CSS class name in a `const` on the top of the file, after the imports
 - Keep components [stateless (controlled)](https://facebook.github.io/react/docs/forms.html#controlled-components). If possible, write components that are simply functions instead of using ES6 Classes or `React.createClass`
 
-## Complex components
+## [Complex components](https://github.com/klarna/ui/wiki/How-to-expose-a-complex-Component)
 
 - Put the `Main` component as the first one in the file
 - Add a fully qualified `displayName` to the individual components (such as `Checklist.Item` to the `Item` component in the Checklist)
