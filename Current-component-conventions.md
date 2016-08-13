@@ -1,5 +1,6 @@
 > Please feel free to ignore these conventions if they get in your way or you are not sure of how to follow them. These are just "best effort" suggestions
 
+- Always write full words. Length is not a problem
 - Make [your components styles overridable](https://github.com/klarna/ui/wiki/How-to-make-a-component-styles-overridable)
 - Put the base CSS class name in a `const` on the top of the file, after the imports
 - Keep components [stateless (controlled)](https://facebook.github.io/react/docs/forms.html#controlled-components). If possible, write components that are simply functions instead of using ES6 Classes or `React.createClass`
