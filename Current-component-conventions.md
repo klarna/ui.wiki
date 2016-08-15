@@ -8,6 +8,7 @@
 - Never use ES6 classes for components. We want to discourage inheritance as much as possible
 - Support a [custom `className` override](https://github.com/klarna/ui/wiki/How-to-support-a-custom-className)
 - Spread the props that you are not capturing over the most significant inner element
+- If a component has a constant set of options (such as arrow positions in the Tooltip component) those have to be exposed as a separate named export
 
 ## [Complex components](https://github.com/klarna/ui/wiki/How-to-expose-a-complex-Component)
 
