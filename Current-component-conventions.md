@@ -11,6 +11,8 @@
 - If a component has a constant set of options (such as arrow positions in the Tooltip component) those have to be exposed as a separate named export
 - If you have to use a `React.createClass` component, you should only implement [lifecycle methods](https://facebook.github.io/react/docs/component-specs.html) in the object. Any other function should be defined outside. Using `this` outside the scope of lifecycle methods is an antipattern. For example, if you need a handler for `onClick`, you can define a `handleClick` function outside of the "class" with the signature `handleClick( <ReactComponent> ) => ( event )`
 
+> Also read [Patterns and practices](https://github.com/klarna/ui/wiki/Patterns-and-practices)
+
 ## [Complex components](https://github.com/klarna/ui/wiki/How-to-expose-a-complex-Component)
 
 - Put the `Main` component as the first one in the file
