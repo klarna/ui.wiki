@@ -39,6 +39,9 @@ Unit tests are going to be skipped and replaced by simply a) making sure the sho
 
 If you have tons of replaces to do, you can always use the grep+sed. Here's the syntax for MacOS:
 
+ls /
+ls
 ```sh
-grep -lr 'ui-react-components/components' PATH_TO_SRC/**/*.jsx | xargs -I@ sed -i '' 's/ui-react-components\/components/ui/' @
+grep -lr 'ui-react-components/components' PATH_TO_SRC/**/*.jsx | \
+xargs -I@ sed -i '' 's/ui-react-components\/components/ui/' @
 ```
