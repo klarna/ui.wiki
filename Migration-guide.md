@@ -12,7 +12,7 @@ It was decided to keep components in the root of the project. This way we accomp
 
 #### CSS Classes
 
-The `cui__` prefix was dropped. So classes now are as simple as `dialog`, `dialog__overlay`, etc.
+The `cui__` prefix was dropped. So classes now are as simple as `dialog`, `dialog__overlay`, etc. If you have overriden something in your project, instead of renaming it, consider using another class and/or [custom styles](https://github.com/klarna/ui/wiki/Custom-styles) (TBD).
 
 #### Export standards
 
