@@ -10,6 +10,10 @@ The first big change is that we no longer have multiple repos, like ui-react-com
 
 It was decided to keep components in the root of the project. This way we accomplish very simple and mnemonic paths, such as `import * as Button from `@klarna/ui/Button`. Some special components may be under a namespace, like uncontrolled, but the most common ones will follow this rule. Also, keeping the components there avoids having an additional build or publish step to move things, something that makes reasoning about where things are more difficult.
 
+#### CSS Classes
+
+The `cui__` prefix was dropped. So classes now are as simple as `dialog`, `dialog__overlay`, etc.
+
 #### Export standards
 
 It was agreed all components with subcomponents should export all, with the main component being called Main. For instance, you should import and use the ContextMenu as follows:
