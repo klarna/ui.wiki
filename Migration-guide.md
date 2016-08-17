@@ -34,3 +34,11 @@ In previous versions components came with `design` as a prop. So if you wanted t
 #### Unit tests
 
 Unit tests are going to be skipped and replaced by simply a) making sure the showcase shows all variations of components and b) running a simpler check that makes sure this variations doesn't break.
+
+#### Tips
+
+If you have tons of replaces to do, you can always use the grep+sed. Here's the syntax for MacOS:
+
+```sh
+grep -lr 'ui-react-components/components' PATH_TO_SRC/**/*.jsx | xargs -I@ sed -i '' 's/ui-react-components\/components/ui/' @
+```
