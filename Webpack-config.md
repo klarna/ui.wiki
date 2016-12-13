@@ -56,3 +56,19 @@ npm install --save babel-polyfill
 ```javascript
 import 'babel-polyfill'
 ```
+
+#### UglifyJsPlugin trouble
+
+_UglifyJsPlugin_ and _css-loader_ have difficult time working together.
+
+Try disabling _css-loader_ minimization if experiencing trouble:
+
+```javascript
+      {
+        test: /\.scss$/,
+        loaders: [
+          'style',
+          'css?modules,-minimize,localIdentName=[local]',
+          'sass'
+      }
+```
