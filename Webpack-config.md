@@ -42,3 +42,17 @@ In addition, you will need a sass+css modules loader:
 ```
 
 You can see more in the project's `webpack.config.js`.
+
+#### Babel polyfill
+
+The code inside this library relies on the [babel-polyfill](https://babeljs.io/docs/usage/polyfill/) to work in older browsers. To use it, install `babel-polyfill` in your project:
+
+```
+npm install --save babel-polyfill
+```
+
+…and include it in the entrypoint of your app:
+
+```javascript
+import 'babel-polyfill'
+```
