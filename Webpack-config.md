@@ -57,11 +57,11 @@ npm install --save babel-polyfill
 import 'babel-polyfill'
 ```
 
-#### UglifyJsPlugin trouble
+#### JS Minification
 
-_UglifyJsPlugin_ and _css-loader_ have difficult time working together.
+Minifying _.js_ files in conjunction with _.css_ minification breaks css modules.
 
-Try disabling _css-loader_ minimization if experiencing trouble:
+Disable _css-loader_ minimization if experiencing trouble:
 
 ```javascript
       {
