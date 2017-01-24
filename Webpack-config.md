@@ -38,6 +38,7 @@ In addition, you will need a sass+css modules loader:
           'style',
           'css?modules,localIdentName=[local]',
           'sass'
+        ]
       }
 ```
 
